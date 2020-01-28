@@ -28,7 +28,8 @@ Example: `You can break that crate with your <c:4>STOMP<c:0> ability.`
 While replacing dialogue in hex mode, certain hex values will show up as symbols in-game (some can also work in plaintext).
 
 Example: 28 48 69 74 20 0B 20 69 6E 20 6D 69 64 2D 61 69 72 2E 29
-Example: (  H   i  t    ![Image of b button](https://drive.google.com/thumbnail?id=1bRH3sEHZt081vgGYHdDoKJDg3moZn8qJ)   i  n     m  i  d  -  a  i  r     .  )
+
+(Hit ![Image of b button](https://drive.google.com/thumbnail?id=1bRH3sEHZt081vgGYHdDoKJDg3moZn8qJ) in mid-air.)
 
 08 - A button ![Image of a button](https://drive.google.com/thumbnail?id=16W8LgkF9dSh9lmvjhKTwAUBgda5OMm8r)
 
