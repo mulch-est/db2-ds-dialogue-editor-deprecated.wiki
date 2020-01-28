@@ -6,6 +6,7 @@
 
 While replacing dialogue, putting <c:X> tags within the dialogue will change the color of the text that appears after that point. 
 (*leaving one of these tags at the end of dialogue has been untested, also need to test whether this crosses over between chapters (is unlikely))
+
 Example: `You can break that crate with your <c:4>STOMP<c:0> ability.`
 
 <c:0> ![Image of <c:0> text](https://drive.google.com/thumbnail?id=1sc1p1fU_TTsFZ4MmTJdEACoB0ZEBYiWC)
@@ -25,6 +26,9 @@ Example: `You can break that crate with your <c:4>STOMP<c:0> ability.`
 ### Symbols
 
 While replacing dialogue in hex mode, certain hex values will show up as symbols in-game (some can also work in plaintext).
+
+Example: 28 48 69 74 20 0B 20 69 6E 20 6D 69 64 2D 61 69 72 2E 29
+Example: (  H   i  t    ![Image of b button](https://drive.google.com/thumbnail?id=1bRH3sEHZt081vgGYHdDoKJDg3moZn8qJ)   i  n     m  i  d  -  a  i  r     .  )
 
 08 - A button ![Image of a button](https://drive.google.com/thumbnail?id=16W8LgkF9dSh9lmvjhKTwAUBgda5OMm8r)
 
