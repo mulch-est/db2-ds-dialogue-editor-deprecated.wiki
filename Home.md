@@ -21,3 +21,13 @@ Example: `You can break that crate with your <c:4>STOMP<c:0> ability.`
 <c:5> and all odds after ![Image of <c:5> text](https://drive.google.com/thumbnail?id=1HHSfFryiXv0rw6WK-NEIBMuefiifdi4_)
 
 <c:6> and all evens after ![Image of <c:6> text](https://drive.google.com/thumbnail?id=1OC99fFJsudQRJG1TZmYYOX8-F9EEj6dM)
+
+### Symbols
+
+While replacing dialogue in hex mode, certain hex values will show up as symbols in-game (some can also work in plaintext).
+
+08 - A button ![Image of a button](https://drive.google.com/thumbnail?id=16W8LgkF9dSh9lmvjhKTwAUBgda5OMm8r)
+
+0B - B button ![Image of b button](https://drive.google.com/thumbnail?id=1bRH3sEHZt081vgGYHdDoKJDg3moZn8qJ)
+
+7E - Lock (~) ![Image of lock](https://drive.google.com/thumbnail?id=1tV_sk0AH8phj-a6q8nyVNh2vFuiPRcFj)
